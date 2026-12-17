@@ -10,15 +10,17 @@ Eric 的每天 100 个表达学习思路：让 AI 每天从热门播客、YouTub
 
 1. **提示词：**复制 [prompt.md](prompt.md) 的全部内容，粘贴给一个能联网搜索的 AI。它会先问你几个问题，回答完就开始发。
 2. **技能：**如果你用的 AI 支持「技能」（Skills），把 [skills/daily-authentic-expressions](skills/daily-authentic-expressions) 这个文件夹装进去，以后说一句「给我今天的表达」就行。
-3. **最省事：**把这个仓库的地址发给你的 AI，说一句「照这个仓库里的 prompt.md 做」。
+
+这是通用版。我自己用的那套，在这个基础上又加了网页、音视频和反馈按钮。
 
 ## 小贴士
 
 - AI 有定时任务，就让它每天早中晚各发一次；没有的话，每天在同一个对话里说一句「继续」。
 - 复习方式你自己定：手写到本子上、每周一份勾选清单、几道填空题，或者你自己的安排。
-- 可选：AI 能做网页的话，可以让它每天把表达放进一页：全部展开，想学的点 ★，周日清单把标星的放最前面。这是我自己的做法，供参考。
+- 可选：AI 能做网页的话，可以让它每天把表达放进一页：全部展开，每条可以标学会了、太简单、不感兴趣、精选，周日清单把精选的放最前面。这是我自己的做法，供参考。
 - 可以把在读的英文书 PDF、一份词表、你的领域或常听的播客发给它，让它从里面找。
-- 拿不准的表达，上网搜一搜（比如用 Google），看看真人在什么场合这样用。
+- 拿不准的表达，用你打得开的词典、搜索或视频网站查一查，看看真人在什么场合这样用。
+- 直接说你的感受：学会了、太简单、不感兴趣、想多点口语，它会照着调整。
 
 ## 许可
 
@@ -32,6 +34,5 @@ Eric's daily expressions method: an AI finds 100+ high-quality, authentic Englis
 
 - `prompt.md`: paste it into any AI chat with web search on. It asks a few questions first, then starts.
 - `skills/daily-authentic-expressions/SKILL.md`: the same method as an [Agent Skills](https://agentskills.io/specification) skill.
-- Simplest: give this repository's address to your AI and ask it to follow `prompt.md`.
 
 Licensed under [CC BY 4.0](LICENSE). Attribution: Eric.
